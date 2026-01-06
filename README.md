@@ -2,6 +2,8 @@
 
 This repository contains my QA practice work for the QAuto project, including **manual test cases**, **API tests**, **database**, **bug reports**, and **screenshots**.
 
+QAuto is a web application for managing users and their cars, including modules such as **Login**, **Registration**, and **User Garage**.
+
 ---
 
 ## Project Structure
@@ -123,6 +125,7 @@ qauto-qa-project/
 1. Open MySQL Workbench.
 2. Execute `schema.sql` to create tables.
 3. Execute `test-data.sql` to insert sample data.
+4. Run queries from `sql-queries.md` to verify data.
 
 ---
 
@@ -142,7 +145,7 @@ qauto-qa-project/
 
 ## 5. Test Plan
 
-- [Test Plan](test-plan/test-plan.md) – overview of modules, testing scope, and priorities.
+- [Full Test Plan](test-plan/test-plan.md) – overview of testing approach, scope, entry/exit criteria, and backend testing.
 
 **Note:** The application contains additional modules that were tested during the QA course.  
 However, only the modules listed above are included in this repository and test plan for portfolio purposes.
